@@ -34,6 +34,11 @@ et charger les fixtures (données de travail) avec :
 ./manage.py loaddata fixtures_users-aliments.json
 ```
 
+### Problèmes connus
+L'installation de `mysql-python` pose problème sur certaines machines.  
+Il est recommandé d'installer plutôt `mysqlclient` (cf. [documentation de Django](https://docs.djangoproject.com/fr/1.8/ref/databases/#mysql-db-api-drivers)).
+Il faut avoir préalablement installé les paquets `python-dev` et `libmysqlclient-dev` (via les dépôts pour Linux ou via homebrew pour Mac OS X).
+
 ## Structure du projet
 Comme tout projet Django, `chocapix-server` est organisé en applications :  
 * **bars_django** est le dossier principal du projet. Il contient les paramètres globaux et les définitions de routes (`urls.py`) ;
